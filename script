@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/thangahrt-collab/aimbot-npc/refs/heads/main/rendz.lua"))()
